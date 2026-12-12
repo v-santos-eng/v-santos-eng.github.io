@@ -4,13 +4,13 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
 document.documentElement.classList.add('js');
 
-// ---------- Language. English lives in the markup; Portuguese sits next to it in data-pt / data-pt-label.
+// ---------- Language. Portuguese lives in the markup; English sits next to it in data-en / data-en-label.
 const swaps = [
-  ...$$('[data-pt]').map((el) => {
+  ...$$('[data-en]').map((el) => {
     const key = el.tagName === 'META' ? 'content' : 'innerHTML';
-    return { el, key, en: el[key], pt: el.dataset.pt };
+    return { el, key, pt: el[key], en: el.dataset.en };
   }),
-  ...$$('[data-pt-label]').map((el) => ({ el, key: 'ariaLabel', en: el.ariaLabel, pt: el.dataset.ptLabel })),
+  ...$$('[data-en-label]').map((el) => ({ el, key: 'ariaLabel', pt: el.ariaLabel, en: el.dataset.enLabel })),
 ];
 const langButtons = $$('[data-lang]');
 
@@ -23,8 +23,8 @@ function setLang(lang) {
 }
 
 let saved = null;
-try { saved = localStorage.getItem('lang'); } catch { /* storage blocked: stay in English */ }
-setLang(saved === 'pt-BR' ? 'pt-BR' : 'en');
+try { saved = localStorage.getItem('lang'); } catch { /* storage blocked: stay in Portuguese */ }
+setLang(saved === 'en' ? 'en' : 'pt-BR');
 $('.lang').hidden = false;
 for (const b of langButtons) {
   b.addEventListener('click', () => {
