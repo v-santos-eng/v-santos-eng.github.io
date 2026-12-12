@@ -10,8 +10,7 @@
   --lime: #d2f24a;
   --night: #0e1114;
   --expo: cubic-bezier(.16, 1, .3, 1);
-  --display: "Clash Display", "Clash fallback", sans-serif;
-  --sans: Geist, "Geist fallback", system-ui, sans-serif;
+  --sans: "Hanken Grotesk", "Hanken fallback", system-ui, sans-serif;
   --mono: "JetBrains Mono", "Mono fallback", ui-monospace, monospace;
   --gap: clamp(1rem, 1.6vw, 1.5rem);
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -24,9 +23,8 @@
 }
 
 /* Local fallbacks sized like the web fonts, so the swap does not shift the page. */
-font-face { font-family: "Clash fallback"; src: local("Arial Bold"), local("Arial"); size-adjust: 100%; ascent-override: 95%; descent-override: 25%; line-gap-override: 3%; }
-font-face { font-family: "Geist fallback"; src: local("Arial"); size-adjust: 104%; }
-font-face { font-family: "Mono fallback"; src: local("Courier New"); size-adjust: 100%; }
+@font-face { font-family: "Hanken fallback"; src: local("Arial"); size-adjust: 100%; ascent-override: 100%; descent-override: 30%; line-gap-override: 0%; }
+@font-face { font-family: "Mono fallback"; src: local("Courier New"); size-adjust: 100%; }
 
 * { box-sizing: border-box; margin: 0; }
 [hidden] { display: none !important; }
@@ -41,7 +39,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .wrap { width: min(100% - 2.5rem, 84rem); margin-inline: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-h1, h2, h3, .mail, .badge dt { font-family: var(--display); font-weight: 600; text-wrap: balance; word-spacing: .12em; }
+h1, h2, h3, .mail, .badge dt { font-weight: 700; text-wrap: balance; }
 h2 { font-size: clamp(2.6rem, 1.4rem + 5.2vw, 6rem); line-height: .98; letter-spacing: -.025em; }
 h3 { font-size: clamp(1.5rem, 1.25rem + 1vw, 2.125rem); line-height: 1.08; letter-spacing: -.015em; }
 p, dd { max-width: 58ch; text-wrap: pretty; }
@@ -83,7 +81,7 @@ h1 { font-size: inherit; }
 .letters > span { display: block; overflow: hidden; padding: .12em .04em .06em; margin-bottom: -.1em; white-space: nowrap; }
 .letters i { display: inline-block; animation: rise .7s var(--expo) both; animation-delay: calc(var(--i) * 35ms); }
 @keyframes rise { from { transform: translateY(115%) rotate(6deg); } }
-.claim { display: block; max-width: 24ch; margin-top: clamp(1.4rem, 3vh, 2.25rem); font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.75rem); line-height: 1.1; letter-spacing: -.008em; animation: appear .7s .45s var(--expo) both; }
+.claim { display: block; max-width: 28ch; margin-top: clamp(1.4rem, 3vh, 2.25rem); font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.75rem); line-height: 1.1; letter-spacing: -.008em; animation: appear .7s .45s var(--expo) both; }
 .intro { display: grid; gap: 1.25rem; margin-top: 1.25rem; animation: appear .7s .6s var(--expo) both; }
 @keyframes appear { from { opacity: 0; transform: translateY(1.25rem); } }
 .lead { max-width: 46ch; color: #c9d0db; }
@@ -98,11 +96,11 @@ h1 { font-size: inherit; }
 
 /* What I do: accordion on small screens, expanding panels on large ones */
 .panels { display: grid; gap: var(--gap); margin-top: clamp(2.5rem, 5vw, 4.5rem); }
-.panel { --tone: var(--lime); position: relative; overflow: hidden; padding: 1.5rem; border-radius: 1.25rem; background: var(--tone); color: var(--night); }
+.panel { --tone: #b4c9ec; position: relative; overflow: hidden; padding: 1.5rem; border-radius: 1.25rem; background: var(--tone); color: var(--night); }
 .p2 { --tone: #8db9ff; }
 .p3 { --tone: #0e1114; color: #f3f4f6; }
 @media (prefers-color-scheme: dark) { .p3 { --tone: #eff1ee; color: #0e1114; } }
-.panel button { display: block; width: 100%; text-align: left; }
+.panel button { display: block; width: 100%; min-height: 3.5rem; text-align: left; }
 .panel button::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .panel :focus-visible { outline: none; }
 .panel:has(:focus-visible) { outline: 3px solid var(--hot); outline-offset: 4px; }
@@ -191,7 +189,7 @@ h1 { font-size: inherit; }
 /* Contact */
 /* A softened ice blue: at this size lime would shout. */
 .contact { --cool: #0e1114; background: #b4c9ec; color: var(--night); padding-block: clamp(5rem, 11vw, 10rem) 2.5rem; overflow: hidden; }
-.mail { max-width: none; margin-top: clamp(2rem, 5vw, 4rem); font-size: min(7.6vw, 7.1rem); line-height: 1.15; letter-spacing: -.04em; white-space: nowrap; }
+.mail { max-width: none; margin-top: clamp(2rem, 5vw, 4rem); font-size: min(8.9vw, 8.6rem); line-height: 1.15; letter-spacing: -.04em; white-space: nowrap; }
 .mail a { text-decoration-thickness: .04em; text-underline-offset: .14em; }
 .copy { display: inline-flex; align-items: center; gap: .75rem; margin-top: clamp(1.75rem, 3vw, 2.5rem); padding: 1.1rem 1.75rem; border-radius: 99px; background: var(--night); color: #f3f4f6; transition: background .3s var(--expo); }
 .copy:hover { background: #28313a; }
@@ -233,6 +231,7 @@ h1 { font-size: inherit; }
   .panels { display: flex; height: clamp(27rem, 42vw, 36rem); }
   .panel { flex: 1 1 0; min-width: 0; padding: 2rem; display: flex; flex-direction: column; justify-content: flex-end; transition: flex-grow .7s var(--expo); }
   .panel.open { flex-grow: 2.3; }
+  .panel button { min-height: 0; }
   .panel h3 { font-size: min(2.35vw, 2.15rem); padding-right: 0; } /* the longest word must fit a closed panel */
   .js .panel .more p { width: min(34rem, 44vw); max-width: none; }
   .art { top: 1.75rem; right: auto; left: 1.75rem; width: clamp(9rem, 15vw, 14rem); stroke-width: 1.3; }
