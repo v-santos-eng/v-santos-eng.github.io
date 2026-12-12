@@ -62,7 +62,8 @@ section:not(.hero) { position: relative; background: var(--bg); color: var(--fg)
 .top { position: absolute; inset: 0 0 auto; z-index: 5; display: flex; align-items: center; gap: clamp(.9rem, 2vw, 2rem); padding-top: 1.25rem; font-size: .9375rem; }
 .home { margin-right: auto; }
 .home svg { display: block; }
-.home path { fill: none; stroke: var(--lime); stroke-width: 6; }
+.home path { fill: none; stroke: var(--lime); stroke-width: 6; stroke-linecap: round; }
+.home circle { fill: var(--lime); }
 .top nav { display: flex; gap: clamp(.9rem, 2vw, 2rem); }
 .top nav a { text-decoration: none; white-space: nowrap; padding-block: .5rem; }
 .top nav a:hover { color: var(--lime); }

@@ -24,7 +24,7 @@ Uma linha contínua desenha o V, segue para o S e termina em um nó, como uma ro
 |---|---|---|
 | Noite | `#0e1114` | Logo em fundo claro, fundo dos ícones |
 | Claro | `#eff1ee` | Logo em fundo escuro |
-| Lima | `#d2f24a` | Logo nos ícones e na imagem de compartilhamento, sempre em fundo escuro |
+| Lima | `#d2f24a` | Logo nos ícones, no topo do site e na imagem de compartilhamento, sempre em fundo escuro |
 
 ## Área de respiro
 
