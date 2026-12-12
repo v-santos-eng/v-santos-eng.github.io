@@ -66,6 +66,7 @@ section p + p { margin-top: 1rem; }
 dl { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: .75rem 2rem; }
 dt { font-weight: 600; }
 dd { margin: 0; }
+.badges { display: flex; flex-wrap: wrap; gap: .5rem; }
 footer { padding: 2rem 0 3rem; }
 @media (max-width: 40rem) {
   .projects li, dl { grid-template-columns: minmax(0, 1fr); }
@@ -143,8 +144,22 @@ footer { padding: 2rem 0 3rem; }
     <section>
       <h2>Background</h2>
       <dl>
-        <dt>Programming and data</dt><dd>Python (pandas, scikit-learn, FastAPI), SQL, Power BI and DAX, Power Automate</dd>
-        <dt>Engineering</dt><dd>SAP S/4HANA, Emulate3D, AutoCAD, Inventor</dd>
+        <dt>Programming and data</dt><dd class="badges">
+          <img src="https://img.shields.io/badge/Python-2d4a56?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="28">
+          <img src="https://img.shields.io/badge/pandas-2d4a56?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" height="28">
+          <img src="https://img.shields.io/badge/scikit--learn-2d4a56?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" height="28">
+          <img src="https://img.shields.io/badge/FastAPI-2d4a56?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28">
+          <img src="https://img.shields.io/badge/SQL-2d4a56?style=flat-square" alt="SQL" height="28">
+          <img src="https://img.shields.io/badge/Power%20BI-2d4a56?style=flat-square" alt="Power BI" height="28">
+          <img src="https://img.shields.io/badge/DAX-2d4a56?style=flat-square" alt="DAX" height="28">
+          <img src="https://img.shields.io/badge/Power%20Automate-2d4a56?style=flat-square" alt="Power Automate" height="28">
+        </dd>
+        <dt>Engineering</dt><dd class="badges">
+          <img src="https://img.shields.io/badge/SAP%20S%2F4HANA-2d4a56?style=flat-square&amp;logo=sap&amp;logoColor=white" alt="SAP S/4HANA" height="28">
+          <img src="https://img.shields.io/badge/Emulate3D-2d4a56?style=flat-square" alt="Emulate3D" height="28">
+          <img src="https://img.shields.io/badge/AutoCAD-2d4a56?style=flat-square&amp;logo=autocad&amp;logoColor=white" alt="AutoCAD" height="28">
+          <img src="https://img.shields.io/badge/Inventor-2d4a56?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="Inventor" height="28">
+        </dd>
         <dt>Education</dt><dd>BSc in Mechanical Engineering (2021), Lean Six Sigma, MBA in progress (2027)</dd>
         <dt>Languages</dt><dd>Brazilian Portuguese (native), English (fluent)</dd>
       </dl>
