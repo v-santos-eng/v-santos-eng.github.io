@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#0e1114" role="img" aria-label="VS">
+  <style>
+    .vs-line { stroke-dasharray: 1 2; animation: vs-draw 1.05s cubic-bezier(.45, 0, .25, 1) both; }
+    .vs-node { transform-origin: 37px 52px; animation: vs-node .2s 1s ease-out both; }
+    @keyframes vs-draw { from { stroke-dashoffset: 1; stroke-opacity: 0; } 1% { stroke-opacity: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes vs-node { from { transform: scale(0); } }
+    @media (prefers-reduced-motion: reduce) { .vs-line, .vs-node { animation: none; } }
+  </style>
+  <path class="vs-line" pathLength="1" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M5 12L13.291 49.491A3.5 3.5 0 0 0 20.104 49.584L27.546 19.815A4 4 0 0 1 35.316 19.849L36.34 24.106A9 9 0 0 0 45.09 31L47.5 31A10.5 10.5 0 0 1 58 41.5L58 41.5A10.5 10.5 0 0 1 47.5 52L37 52"/>
+  <circle class="vs-node" cx="37" cy="52" r="5.5" fill="currentColor"/>
+</svg>
