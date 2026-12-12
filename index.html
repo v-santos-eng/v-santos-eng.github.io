@@ -7,13 +7,12 @@
 <meta name="description" content="Mechanical engineer working where operations, data and automation meet: production planning, system simulation, dashboards and scripts." data-pt="Engenheiro mecânico na interseção de operações, dados e automação: planejamento de produção, simulação de sistemas, dashboards e scripts.">
 <link rel="canonical" href="https://v-santos-eng.github.io/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f8f6f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151a1b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0b0f17">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://v-santos-eng.github.io/">
 <meta property="og:title" content="Vinícius Santos, mechanical engineer">
 <meta property="og:description" content="I make complicated operations run like simple ones.">
-<meta property="og:image" content="https://v-santos-eng.github.io/assets/og.png">
+<meta property="og:image" content="https://v-santos-eng.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Vinícius Santos. I make complicated operations run like simple ones.">
@@ -21,15 +20,21 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..500&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=JetBrains+Mono:wght@400..600&amp;display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=JetBrains+Mono:wght@400..600&amp;display=swap"><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600&amp;display=swap"></noscript>
 <script src="main.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" integrity="sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" integrity="sha384-P8VzCVnT9NBUkMrpcIZrJbA7EBjJvh/fJS6PmP+4nLIM284DtsImIv8D0fFjIkeh" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js" integrity="sha384-kdY9hFBPoAPpxcrLihsO3APivFOxtQwSeYdzFD5CIIfLurwhdMrEHhkQxZJDkxgk" crossorigin="anonymous" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-pt="Ir para o conteúdo">Skip to content</a>
-
 <header class="wrap top">
-  <p class="name">Vinícius Santos</p>
+  <a class="home" href="#main" aria-label="Vinícius Santos"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><path d="M9 19l10 26 10-26M53 24c-1.500-4-4.500-5.500-8-5.500-5 0-8.500 2.500-8.500 6.500 0 9 17.500 4.500 17.500 13.500 0 4.500-4 7-9 7-4.500 0-8-2-9.500-6.500"/></svg></a>
   <nav aria-label="Contact" data-pt-label="Contato">
     <a href="mailto:vinicius020@gmail.com" data-pt="E-mail">Email</a>
     <a href="https://www.linkedin.com/in/vinicius-sag">LinkedIn</a>
@@ -42,56 +47,89 @@
 </header>
 
 <main id="main">
-  <section class="wrap hero">
-    <h1 data-pt="Faço operação complicada rodar como se fosse simples.">I make complicated operations run like simple ones.</h1>
-    <p class="lead" data-pt="Sou engenheiro mecânico. Planejo e controlo produção, modelo e simulo sistemas, e construo as ferramentas que faltam.">I’m a mechanical engineer. I plan and control production, model and simulate systems, and build the tools that are missing.</p>
-    <div class="aside">
-      <!-- Photo: add assets/portrait.jpg (4:5) and uncomment. The layout already makes room for it.
-      <img class="portrait" src="assets/portrait.jpg" width="480" height="600" alt="Portrait of Vinícius Santos"> -->
-      <ul class="anchors">
+  <section class="hero">
+    <div class="mesh" aria-hidden="true"></div>
+    <canvas class="flow" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1>
+        <span class="name"><span class="sr">Vinícius Santos. </span><span class="letters" aria-hidden="true"><span><i style="--i:0">V</i><i style="--i:1">i</i><i style="--i:2">n</i><i style="--i:3">í</i><i style="--i:4">c</i><i style="--i:5">i</i><i style="--i:6">u</i><i style="--i:7">s</i></span><span><i style="--i:8">S</i><i style="--i:9">a</i><i style="--i:10">n</i><i style="--i:11">t</i><i style="--i:12">o</i><i style="--i:13">s</i></span></span></span>
+        <span class="claim" data-pt="Faço operação complicada rodar como se fosse simples.">I make complicated operations run like simple ones.</span>
+      </h1>
+      <div class="intro">
+        <p class="lead" data-pt="Sou engenheiro mecânico. Planejo e controlo produção, modelo e simulo sistemas, e construo as ferramentas que faltam.">I’m a mechanical engineer. I plan and control production, model and simulate systems, and build the tools that are missing.</p>
+        <ul class="anchors">
         <li data-pt="Operações">Operations</li>
         <li data-pt="Dados">Data</li>
         <li data-pt="Automação">Automation</li>
       </ul>
+        <p class="caption" data-pt="O mesmo trabalho, nivelado.">The same work, levelled.</p>
+      </div>
     </div>
-    <figure class="level">
-      <svg viewBox="0 0 1080 208" preserveAspectRatio="none" aria-hidden="true">
-        <g class="ghost"><rect x="92" y="80" width="86" height="22"/><rect x="92" y="54" width="86" height="22"/><rect x="272" y="80" width="86" height="22"/><rect x="272" y="54" width="86" height="22"/><rect x="272" y="28" width="86" height="22"/><rect x="542" y="80" width="86" height="22"/><rect x="722" y="80" width="86" height="22"/><rect x="722" y="54" width="86" height="22"/><rect x="722" y="28" width="86" height="22"/><rect x="722" y="2" width="86" height="22"/><rect x="902" y="80" width="86" height="22"/></g>
-        <g class="base"><rect x="2" y="184" width="86" height="22"/><rect x="2" y="158" width="86" height="22"/><rect x="92" y="184" width="86" height="22"/><rect x="92" y="158" width="86" height="22"/><rect x="92" y="132" width="86" height="22"/><rect x="92" y="106" width="86" height="22"/><rect x="182" y="184" width="86" height="22"/><rect x="182" y="158" width="86" height="22"/><rect x="182" y="132" width="86" height="22"/><rect x="272" y="184" width="86" height="22"/><rect x="272" y="158" width="86" height="22"/><rect x="272" y="132" width="86" height="22"/><rect x="272" y="106" width="86" height="22"/><rect x="362" y="184" width="86" height="22"/><rect x="362" y="158" width="86" height="22"/><rect x="362" y="132" width="86" height="22"/><rect x="362" y="106" width="86" height="22"/><rect x="452" y="184" width="86" height="22"/><rect x="542" y="184" width="86" height="22"/><rect x="542" y="158" width="86" height="22"/><rect x="542" y="132" width="86" height="22"/><rect x="542" y="106" width="86" height="22"/><rect x="632" y="184" width="86" height="22"/><rect x="632" y="158" width="86" height="22"/><rect x="722" y="184" width="86" height="22"/><rect x="722" y="158" width="86" height="22"/><rect x="722" y="132" width="86" height="22"/><rect x="722" y="106" width="86" height="22"/><rect x="812" y="184" width="86" height="22"/><rect x="812" y="158" width="86" height="22"/><rect x="812" y="132" width="86" height="22"/><rect x="902" y="184" width="86" height="22"/><rect x="902" y="158" width="86" height="22"/><rect x="902" y="132" width="86" height="22"/><rect x="902" y="106" width="86" height="22"/><rect x="992" y="184" width="86" height="22"/><rect x="992" y="158" width="86" height="22"/></g>
-        <g class="moved"><rect x="2" y="132" width="86" height="22" style="--x:90px;--y:-52px;--i:0"/><rect x="2" y="106" width="86" height="22" style="--x:90px;--y:-52px;--i:1"/><rect x="182" y="106" width="86" height="22" style="--x:90px;--y:-26px;--i:2"/><rect x="452" y="158" width="86" height="22" style="--x:-180px;--y:-104px;--i:3"/><rect x="452" y="132" width="86" height="22" style="--x:-180px;--y:-104px;--i:4"/><rect x="452" y="106" width="86" height="22" style="--x:90px;--y:-26px;--i:5"/><rect x="632" y="132" width="86" height="22" style="--x:90px;--y:-52px;--i:6"/><rect x="632" y="106" width="86" height="22" style="--x:90px;--y:-52px;--i:7"/><rect x="812" y="106" width="86" height="22" style="--x:-90px;--y:-78px;--i:8"/><rect x="992" y="132" width="86" height="22" style="--x:-270px;--y:-130px;--i:9"/><rect x="992" y="106" width="86" height="22" style="--x:-90px;--y:-26px;--i:10"/></g>
-      </svg>
-      <figcaption data-pt="O mesmo trabalho, nivelado.">The same work, levelled.</figcaption>
-    </figure>
+    <a class="scroll" href="#do" aria-label="What I do" data-pt-label="O que eu faço"><span></span></a>
   </section>
 
-  <section class="wrap split" aria-labelledby="do">
-    <h2 id="do" data-pt="O que eu faço">What I do</h2>
-    <ul class="fronts">
-      <li>
-        <h3 data-pt="Planejo a produção">Plan production</h3>
-        <p data-pt="Transformo demanda, capacidade e material em um plano que a fábrica consegue cumprir.">I turn demand, capacity and material into a plan the factory can keep.</p>
-        <p class="tools">SAP S/4HANA (PP, MM, SD, VC), Lean Six Sigma</p>
-      </li>
-      <li>
-        <h3 data-pt="Modelo e simulo sistemas">Model and simulate systems</h3>
-        <p data-pt="Testo a ideia em um modelo antes que alguém precise construí-la.">I test the idea in a model before anyone has to build it.</p>
-        <p class="tools">Emulate3D, AutoCAD, SolidWorks</p>
-      </li>
-      <li>
-        <h3 data-pt="Construo as ferramentas que faltam">Build the missing tools</h3>
-        <p data-pt="Quando o trabalho depende de copiar e conferir à mão, escrevo o dashboard, a automação ou o script que assume a tarefa.">When work depends on copying and checking by hand, I write the dashboard, automation or script that takes it over.</p>
-        <p class="tools">Python, Power BI, Power Automate</p>
-      </li>
-    </ul>
+  <section class="light" aria-labelledby="do">
+    <div class="wrap">
+      <h2 id="do" data-pt="O que eu faço">What I do</h2>
+      <ul class="panels">
+        <li class="panel p1">
+          <h3><button type="button" aria-expanded="true" aria-controls="front1"><span data-pt="Planejo a produção">Plan production</span></button></h3>
+          <svg class="art plan" viewBox="0 0 200 200" aria-hidden="true">
+            <path class="faint" d="M20 30v140M60 30v140M100 30v140M140 30v140M180 30v140"/>
+            <path class="run" pathLength="100" d="M20 50h160"/>
+            <path class="run" pathLength="100" d="M20 83h160"/>
+            <path class="run" pathLength="100" d="M20 117h160"/>
+            <path class="run" pathLength="100" d="M20 150h160"/>
+          </svg>
+          <div class="more" id="front1"><div>
+            <p data-pt="Transformo demanda, capacidade e material em um plano que a fábrica consegue cumprir.">I turn demand, capacity and material into a plan the factory can keep.</p>
+            <p class="tools">SAP S/4HANA (PP, MM, SD, VC), Lean Six Sigma</p>
+          </div></div>
+        </li>
+        <li class="panel p2">
+          <h3><button type="button" aria-expanded="true" aria-controls="front2"><span data-pt="Modelo e simulo sistemas">Model and simulate systems</span></button></h3>
+          <svg class="art model" viewBox="0 0 200 200" aria-hidden="true">
+            <path class="faint" d="M100 20l70 40v80l-70 40-70-40V60zM30 60l70 40 70-40M100 100v80"/>
+            <path class="trace" pathLength="100" d="M100 20l70 40v80l-70 40-70-40V60z"/>
+            <path class="trace t2" pathLength="100" d="M30 60l70 40 70-40"/>
+            <path class="scan" d="M30 100l70 40 70-40-70-40z"/>
+          </svg>
+          <div class="more" id="front2"><div>
+            <p data-pt="Testo a ideia em um modelo antes que alguém precise construí-la.">I test the idea in a model before anyone has to build it.</p>
+            <p class="tools">Emulate3D, AutoCAD, SolidWorks</p>
+          </div></div>
+        </li>
+        <li class="panel p3">
+          <h3><button type="button" aria-expanded="true" aria-controls="front3"><span data-pt="Construo as ferramentas que faltam">Build the missing tools</span></button></h3>
+          <svg class="art build" viewBox="0 0 200 200" aria-hidden="true">
+            <path class="faint" d="M30 50C90 50 80 100 120 100M30 100h90M30 150c60 0 50-50 90-50M120 100h55"/>
+            <path class="signal" pathLength="100" d="M30 50C90 50 80 100 120 100h55"/>
+            <path class="signal s2" pathLength="100" d="M30 100h145"/>
+            <path class="signal s3" pathLength="100" d="M30 150c60 0 50-50 90-50h55"/>
+            <circle cx="30" cy="50" r="5"/><circle cx="30" cy="100" r="5"/><circle cx="30" cy="150" r="5"/><circle cx="120" cy="100" r="9"/><circle cx="175" cy="100" r="5"/>
+          </svg>
+          <div class="more" id="front3"><div>
+            <p data-pt="Quando o trabalho depende de copiar e conferir à mão, escrevo o dashboard, a automação ou o script que assume a tarefa.">When work depends on copying and checking by hand, I write the dashboard, automation or script that takes it over.</p>
+            <p class="tools">Python, Power BI, Power Automate</p>
+          </div></div>
+        </li>
+      </ul>
+    </div>
   </section>
 
-  <section class="wrap" aria-labelledby="work">
+  <div class="marquee">
+    <ul><li>SAP S/4HANA</li><li>Power BI</li><li>Power Automate</li><li>Python</li><li>Emulate3D</li><li>AutoCAD</li><li>SolidWorks</li><li>Lean Six Sigma</li></ul>
+    <ul aria-hidden="true"><li>SAP S/4HANA</li><li>Power BI</li><li>Power Automate</li><li>Python</li><li>Emulate3D</li><li>AutoCAD</li><li>SolidWorks</li><li>Lean Six Sigma</li></ul>
+  </div>
+
+  <section aria-labelledby="work">
+    <div class="wrap">
     <div class="work-head">
       <h2 id="work" data-pt="Trabalhos selecionados">Selected work</h2>
       <p data-pt="Nomes de empresas, clientes e dados internos ficam de fora.">Company names, customers and internal data are left out.</p>
     </div>
-    <div class="cases">
-      <article>
+    <div class="bento">
+      <article class="case a">
         <h3 data-pt="Muitas exportações, uma tabela">Many exports, one table</h3>
         <p class="tools" data-pt="Automação em Python">Python automation</p>
         <dl>
@@ -100,11 +138,11 @@
           <dt data-pt="O que fiz">What I did</dt>
           <dd data-pt="Escrevi um script que reúne tudo em uma pasta de trabalho do Excel pronta para o Power BI e, a cada execução, processa só os arquivos novos.">I wrote a script that flattens everything into one Excel workbook ready for Power BI, and processes only the new files on each run.</dd>
           <dt data-pt="Resultado">Result</dt>
-          <dd data-pt="O que antes exigia abrir arquivo por arquivo virou uma atualização no Power BI.">What used to mean opening files one by one is now a refresh in Power BI.</dd>
+          <dd class="result" data-pt="O que antes exigia abrir arquivo por arquivo virou uma atualização no Power BI.">What used to mean opening files one by one is now a refresh in Power BI.</dd>
         </dl>
         <p><a href="https://github.com/v-santos-eng/boq-export-consolidator" data-pt="Ver a versão genérica no GitHub">See the generic version on GitHub</a></p>
       </article>
-      <article>
+      <article class="case b">
         <h3 data-pt="Fluxo de embalagem">Packaging flow</h3>
         <p class="tools" data-pt="Projeto Lean Six Sigma">Lean Six Sigma project</p>
         <dl>
@@ -113,10 +151,10 @@
           <dt data-pt="O que fiz">What I did</dt>
           <dd data-pt="Implantei no SAP um processo de unidades de manuseio que eliminou esses lançamentos.">I set up a handling unit process in SAP that removed those postings.</dd>
           <dt data-pt="Resultado">Result</dt>
-          <dd data-pt="Fim dos lançamentos manuais e cerca de 6 horas economizadas por semana.">No more manual postings, and around 6 hours a week saved.</dd>
+          <dd class="result" data-pt="Fim dos lançamentos manuais e cerca de <b><i data-count>6</i> horas</b> economizadas por semana.">No more manual postings, and around <b><i data-count>6</i> hours</b> a week saved.</dd>
         </dl>
       </article>
-      <article>
+      <article class="case c">
         <h3 data-pt="Indicadores de entrega">Delivery indicators</h3>
         <p class="tools" data-pt="Dashboard em Power BI">Power BI dashboard</p>
         <dl>
@@ -125,10 +163,10 @@
           <dt data-pt="O que fiz">What I did</dt>
           <dd data-pt="Construí o dashboard em Power BI, com Power Automate, e acompanho os indicadores com os dois times.">I built the dashboard in Power BI, with Power Automate, and review it with both teams.</dd>
           <dt data-pt="Resultado">Result</dt>
-          <dd data-pt="Hoje faz parte dos relatórios da planta.">It is part of the plant’s reporting today.</dd>
+          <dd class="result" data-pt="Hoje faz parte dos relatórios da planta.">It is part of the plant’s reporting today.</dd>
         </dl>
       </article>
-      <article>
+      <article class="case d">
         <h3 data-pt="Simulação de sistemas">System simulation</h3>
         <p class="tools" data-pt="Simulação em Emulate3D">Emulate3D simulation</p>
         <dl>
@@ -137,15 +175,23 @@
           <dt data-pt="O que fiz">What I did</dt>
           <dd data-pt="Modelei o sistema no Emulate3D e encontrei um reposicionamento de módulos e um novo espaçamento de zonas.">I modelled it in Emulate3D and found a better position for the modules and a new zone spacing.</dd>
           <dt data-pt="Resultado">Result</dt>
-          <dd data-pt="Mais vazão com menos módulos de transferência no projeto.">Higher throughput with fewer transfer modules in the design.</dd>
+          <dd class="result" data-pt="Mais vazão com menos módulos de transferência no projeto.">Higher throughput with fewer transfer modules in the design.</dd>
         </dl>
       </article>
     </div>
+    </div>
   </section>
 
-  <section class="wrap split" aria-labelledby="path">
-    <h2 id="path" data-pt="Do chão de fábrica aos sistemas">From the shop floor to systems</h2>
-    <ol class="path">
+  <section class="light" aria-labelledby="path">
+    <div class="wrap split">
+    <div class="side">
+      <h2 id="path" data-pt="Do chão de fábrica aos sistemas">From the shop floor to systems</h2>
+      <!-- Photo: add assets/portrait.jpg (4:5) and uncomment. The layout already makes room for it.
+      <img class="portrait" src="assets/portrait.jpg" width="480" height="600" alt="Portrait of Vinícius Santos"> -->
+    </div>
+    <div class="track">
+      <span class="rail" aria-hidden="true"><span></span></span>
+      <ol class="path">
       <li>
         <h3 data-pt="Operador de célula robotizada">Robotic cell operator</h3>
         <p data-pt="Operação de uma célula robotizada FANUC na indústria automotiva.">Ran a FANUC robotic cell in the automotive industry.</p>
@@ -163,28 +209,38 @@
         <p data-pt="Hoje, em uma multinacional de componentes industriais, em contato diário com times da Europa e da China.">Today, at a multinational maker of industrial components, working daily with teams in Europe and China.</p>
       </li>
     </ol>
+    </div>
+    </div>
   </section>
 
-  <section class="wrap split" aria-labelledby="edu">
-    <h2 id="edu" data-pt="Formação e certificações">Education and certifications</h2>
-    <dl class="edu">
-      <dt data-pt="Engenharia Mecânica">Mechanical Engineering</dt>
-      <dd data-pt="Graduação, Fundação Hermínio Ometto (FHO), 2021. Registro ativo no CREA-SP.">Bachelor’s degree, Fundação Hermínio Ometto (FHO), 2021. Active CREA-SP registration, Brazil’s professional engineering council.</dd>
-      <dt>MBA, FGV</dt>
-      <dd data-pt="Em andamento, conclusão em 2027.">In progress, finishing in 2027.</dd>
-      <dt>Lean Six Sigma</dt>
-      <dd>Black Belt</dd>
-      <dt data-pt="Idiomas">Languages</dt>
-      <dd data-pt="Português nativo e inglês avançado, em uso diário.">Native Portuguese and advanced English, used every day.</dd>
-    </dl>
+  <section aria-labelledby="edu">
+    <div class="wrap">
+      <h2 id="edu" data-pt="Formação e certificações">Education and certifications</h2>
+      <dl class="badges">
+        <div class="badge"><dt data-pt="Engenharia Mecânica">Mechanical Engineering</dt><dd data-pt="Graduação, Fundação Hermínio Ometto (FHO), 2021. Registro ativo no CREA-SP.">Bachelor’s degree, Fundação Hermínio Ometto (FHO), 2021. Active CREA-SP registration, Brazil’s professional engineering council.</dd></div>
+        <div class="badge"><dt>MBA, FGV</dt><dd data-pt="Em andamento, conclusão em 2027.">In progress, finishing in 2027.</dd></div>
+        <div class="badge"><dt>Lean Six Sigma</dt><dd>Black Belt</dd></div>
+        <div class="badge"><dt data-pt="Idiomas">Languages</dt><dd data-pt="Português nativo e inglês avançado, em uso diário.">Native Portuguese and advanced English, used every day.</dd></div>
+      </dl>
+    </div>
   </section>
 </main>
 
-<footer class="wrap">
-  <p class="mail"><a href="mailto:vinicius020@gmail.com">vinicius020@gmail.com</a></p>
-  <p><a href="https://www.linkedin.com/in/vinicius-sag">linkedin.com/in/vinicius-sag</a></p>
-  <p><a href="https://github.com/v-santos-eng">github.com/v-santos-eng</a></p>
-  <p class="place">Brazil</p>
+<footer class="contact">
+  <div class="wrap">
+    <h2 data-pt="Contato">Contact</h2>
+    <p class="mail"><a href="mailto:vinicius020@gmail.com">vinicius020@gmail.com</a></p>
+    <button type="button" class="copy" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg>
+      <span class="idle" data-pt="Copiar e-mail">Copy email</span><span class="done" data-pt="Copiado">Copied</span>
+    </button>
+    <span class="sr" role="status"></span>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/vinicius-sag">linkedin.com/in/vinicius-sag</a>
+      <a href="https://github.com/v-santos-eng">github.com/v-santos-eng</a>
+      <span>Brazil</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
