@@ -4,35 +4,6 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
 document.documentElement.classList.add('js');
 
-// ---------- Language. Portuguese lives in the markup; English sits next to it in data-en / data-en-label.
-const swaps = [
-  ...$$('[data-en]').map((el) => {
-    const key = el.tagName === 'META' ? 'content' : 'innerHTML';
-    return { el, key, pt: el[key], en: el.dataset.en };
-  }),
-  ...$$('[data-en-label]').map((el) => ({ el, key: 'ariaLabel', pt: el.ariaLabel, en: el.dataset.enLabel })),
-];
-const langButtons = $$('[data-lang]');
-
-function setLang(lang) {
-  const pt = lang === 'pt-BR';
-  document.documentElement.lang = pt ? 'pt-BR' : 'en';
-  for (const s of swaps) s.el[s.key] = pt ? s.pt : s.en;
-  for (const b of langButtons) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
-  window.ScrollTrigger?.refresh(); // text length changed, so trigger positions did too
-}
-
-let saved = null;
-try { saved = localStorage.getItem('lang'); } catch { /* storage blocked: stay in Portuguese */ }
-setLang(saved === 'en' ? 'en' : 'pt-BR');
-$('.lang').hidden = false;
-for (const b of langButtons) {
-  b.addEventListener('click', () => {
-    setLang(b.dataset.lang);
-    try { localStorage.setItem('lang', b.dataset.lang); } catch { /* choice lasts for this visit only */ }
-  });
-}
-
 // ---------- Hero: trajectories that start tangled, converge, and leave in order.
 function flow(canvas) {
   const ctx = canvas.getContext('2d');
@@ -145,7 +116,7 @@ function flow(canvas) {
     });
   }
 }
-flow($('.flow'));
+if ($('.flow')) flow($('.flow')); // project pages share this script but have no hero
 
 // ---------- What I do: hover opens on desktop, tap toggles on mobile.
 const panels = $$('.panel');
@@ -218,6 +189,12 @@ document.addEventListener('DOMContentLoaded', () => {
   reveal('.panel, .badge', 72);
   reveal('.case > *', 36); // the card itself keeps its transform free for the tilt
 
+  if ($('.hero')) homeMotion();
+  if (mouse) pointerMotion();
+  document.fonts.ready.then(() => ScrollTrigger.refresh());
+});
+
+function homeMotion() {
   // Layers leave the hero at different speeds.
   const leave = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
   gsap.to('.hero .wrap', { yPercent: -14, ease: 'none', scrollTrigger: leave });
@@ -238,27 +215,26 @@ document.addEventListener('DOMContentLoaded', () => {
       gsap.to(s, { v: end, duration: 1.1, ease: 'power3.out', onUpdate: () => { n.textContent = Math.round(s.v); } });
     },
   });
+}
 
-  if (mouse) {
-    const follow = (el, duration) => ['x', 'y'].map((axis) => gsap.quickTo(el, axis, { duration, ease: 'power3' }));
-    const ring = document.createElement('div');
-    ring.className = 'cursor';
-    ring.hidden = true;
-    document.body.append(ring);
-    const [x, y] = follow(ring, .35);
-    addEventListener('pointermove', (e) => {
-      ring.hidden = false;
-      x(e.clientX); y(e.clientY);
-      ring.classList.toggle('big', !!e.target.closest?.('a, button'));
-    }, { passive: true });
-    document.documentElement.addEventListener('pointerleave', () => { ring.hidden = true; });
+function pointerMotion() {
+  const follow = (el, duration) => ['x', 'y'].map((axis) => gsap.quickTo(el, axis, { duration, ease: 'power3' }));
+  const ring = document.createElement('div');
+  ring.className = 'cursor';
+  ring.hidden = true;
+  document.body.append(ring);
+  const [x, y] = follow(ring, .35);
+  addEventListener('pointermove', (e) => {
+    ring.hidden = false;
+    x(e.clientX); y(e.clientY);
+    ring.classList.toggle('big', !!e.target.closest?.('a, button'));
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { ring.hidden = true; });
 
-    const [bx, by] = follow(copy, .5);
-    copy.addEventListener('pointermove', (e) => {
-      const r = copy.getBoundingClientRect();
-      bx((e.clientX - r.left - r.width / 2) * .35); by((e.clientY - r.top - r.height / 2) * .35);
-    });
-    copy.addEventListener('pointerleave', () => { bx(0); by(0); });
-  }
-  document.fonts.ready.then(() => ScrollTrigger.refresh());
-});
+  const [bx, by] = follow(copy, .5);
+  copy.addEventListener('pointermove', (e) => {
+    const r = copy.getBoundingClientRect();
+    bx((e.clientX - r.left - r.width / 2) * .35); by((e.clientY - r.top - r.height / 2) * .35);
+  });
+  copy.addEventListener('pointerleave', () => { bx(0); by(0); });
+}

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 480 200" aria-hidden="true">
+<g class="ink"><rect x="20" y="22" width="34" height="44" rx="4"/><path d="M27 36h20M27 45h14"/><rect x="66" y="22" width="34" height="44" rx="4"/><path d="M73 36h20M73 45h14"/><rect x="112" y="22" width="34" height="44" rx="4"/><path d="M119 36h20M119 45h14"/><rect x="20" y="78" width="34" height="44" rx="4"/><path d="M27 92h20M27 101h14"/><rect x="66" y="78" width="34" height="44" rx="4"/><path d="M73 92h20M73 101h14"/><rect x="112" y="78" width="34" height="44" rx="4"/><path d="M119 92h20M119 101h14"/><rect x="20" y="134" width="34" height="44" rx="4"/><path d="M27 148h20M27 157h14"/><rect x="66" y="134" width="34" height="44" rx="4"/><path d="M73 148h20M73 157h14"/><rect x="112" y="134" width="34" height="44" rx="4"/><path d="M119 148h20M119 157h14"/></g>
+<g class="thread"><path d="M160 44C215 44 205 72 262 72"/><path d="M160 100h102"/><path d="M160 156c55 0 45-28 102-28"/></g>
+<g class="ink"><rect x="272" y="32" width="188" height="136" rx="8"/><path d="M272 86h188M272 113h188M272 140h188M335 59v109M397 59v109"/></g>
+<path class="fill" d="M280 32h172a8 8 0 0 1 8 8v19H272V40a8 8 0 0 1 8-8z"/>
+</svg>

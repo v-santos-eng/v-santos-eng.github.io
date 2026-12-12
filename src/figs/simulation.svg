@@ -1,0 +1,6 @@
+<svg viewBox="0 6 480 136" aria-hidden="true">
+<g class="ink"><path class="soft" d="M36 78v44M52 78v44M68 78v44M84 78v44M100 78v44M116 78v44M132 78v44M148 78v44M164 78v44M180 78v44M196 78v44M212 78v44M228 78v44M244 78v44M260 78v44M276 78v44M292 78v44M308 78v44M324 78v44M340 78v44M356 78v44M372 78v44M388 78v44M404 78v44M420 78v44M436 78v44M452 78v44"/><path d="M20 78h196M284 78h176M20 122h440"/><path d="M216 78V16M284 78V16"/><path class="soft" d="M216 26h68M216 40h68M216 54h68M216 68h68"/></g>
+<path class="zone" d="M112 66v68M204 66v68M296 66v68M388 66v68"/>
+<g><rect class="fill" x="46" y="86" width="40" height="28" rx="4"/><rect class="fill" x="138" y="86" width="40" height="28" rx="4"/><rect class="fill" x="322" y="86" width="40" height="28" rx="4"/><rect class="fill" x="414" y="86" width="40" height="28" rx="4"/></g>
+<rect class="lift" x="232" y="34" width="36" height="28" rx="4"/>
+</svg>

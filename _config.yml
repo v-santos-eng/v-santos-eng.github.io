@@ -1,0 +1,2 @@
+# GitHub Pages: files that are not part of the site
+exclude: [README.md, src, tools, tests, package.json, package-lock.json, playwright.config.mjs, node_modules]
