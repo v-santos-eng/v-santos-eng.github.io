@@ -121,6 +121,20 @@ test('every card opens its project, and the projects link to each other in a loo
   }
 });
 
+test('visits are counted once per page by a pinned script, without cookies, and never from a local copy', async ({ page, context }) => {
+  const sent = [];
+  page.on('request', (r) => r.url().includes('goatcounter.com') && sent.push(r.url()));
+  for (const { path } of all) {
+    await page.goto('/' + path);
+    const tag = page.locator('script[data-goatcounter]');
+    await expect(tag).toHaveCount(1);
+    await expect(tag).toHaveAttribute('data-goatcounter', 'https://vinicius020.goatcounter.com/count');
+    await expect(tag).toHaveAttribute('integrity', /^sha384-/);
+  }
+  expect(sent).toEqual([]);
+  expect(await context.cookies()).toEqual([]);
+});
+
 test('every illustration says it is one', async ({ page }) => {
   for (const { path } of all) {
     await page.goto('/' + path);

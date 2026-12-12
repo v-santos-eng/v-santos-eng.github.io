@@ -20,4 +20,6 @@ npm run build   # writes the pages in both languages
 npm test        # checks the pages are up to date, then tests in Chromium, Firefox and WebKit
 ```
 
+Visits are counted by GoatCounter, without cookies; see `src/layout.html`.
+
 The tests serve the site with Python 3. The logo guide is in `brand/README.md`.
