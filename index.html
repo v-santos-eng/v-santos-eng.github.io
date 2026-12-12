@@ -3,172 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vinícius Santos, mechanical engineer in production planning</title>
-<meta name="description" content="Mechanical engineer in São Paulo who builds the scripts, integrations and data models that production planning runs on, with Python, SQL, Power BI and SAP.">
+<title data-pt="Vinícius Santos, engenheiro mecânico: operações, dados e automação">Vinícius Santos, mechanical engineer: operations, data and automation</title>
+<meta name="description" content="Mechanical engineer working where operations, data and automation meet: production planning, system simulation, dashboards and scripts." data-pt="Engenheiro mecânico na interseção de operações, dados e automação: planejamento de produção, simulação de sistemas, dashboards e scripts.">
 <link rel="canonical" href="https://v-santos-eng.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8f6f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151a1b" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://v-santos-eng.github.io/">
-<meta property="og:title" content="Vinícius Santos, mechanical engineer in production planning">
-<meta property="og:description" content="Mechanical engineer in São Paulo who builds the scripts, integrations and data models that production planning runs on, with Python, SQL, Power BI and SAP.">
+<meta property="og:title" content="Vinícius Santos, mechanical engineer">
+<meta property="og:description" content="I make complicated operations run like simple ones.">
+<meta property="og:image" content="https://v-santos-eng.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vinícius Santos. I make complicated operations run like simple ones.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
-<style>
-:root {
-  --steel: #dfe6e8;
-  --sheet: #f3f6f6;
-  --ink: #15303b;
-  --belt: #2d4a56;
-  --carton: #c98f4e;
-  --link: #0b5c73;
-}
-* { box-sizing: border-box; margin: 0; }
-body { background: var(--steel); color: var(--ink); font: 400 1.125rem/1.55 Barlow, "Segoe UI", sans-serif; }
-.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
-h1, h2, h3 { font-family: "Barlow Semi Condensed", Barlow, sans-serif; font-weight: 600; line-height: 1.1; text-wrap: balance; }
-h1 { font-size: clamp(2.25rem, 6.5vw, 4.25rem); letter-spacing: -.015em; max-width: 17ch; }
-h2 { font-size: 1.9rem; margin-bottom: 1.5rem; }
-h3 { font-size: 1.35rem; }
-p { max-width: 64ch; }
-a { color: var(--link); text-underline-offset: .18em; }
-a:hover { text-decoration-thickness: 2px; }
-a:focus-visible { outline: 3px solid var(--carton); outline-offset: 3px; }
-
-.top { padding-top: 2rem; }
-.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: clamp(2.5rem, 7vw, 5rem); }
-.top strong { font-weight: 600; }
-.top nav { display: flex; gap: 1.5rem; }
-.lead { margin-top: 1.5rem; font-size: 1.25rem; }
-
-.line { margin: 3rem 0 0; }
-.line svg { display: block; width: 100%; height: auto; overflow: hidden; }
-.lanes { display: grid; grid-template-columns: repeat(3, 1fr); padding: .5rem 0 3rem; text-align: center; font-weight: 500; line-height: 1.3; }
-.box { animation: 9s cubic-bezier(.45, 0, .55, 1) infinite both; }
-.b1 { animation-name: lane1; animation-delay: -1s; }
-.b2 { animation-name: lane2; animation-delay: -7s; }
-.b3 { animation-name: lane3; animation-delay: -4s; }
-@keyframes lane1 { 0% { transform: translate(-60px, 22px); } 25% { transform: translate(128px, 22px); } 45%, 100% { transform: translate(128px, 220px); } }
-@keyframes lane2 { 0% { transform: translate(-60px, 22px); } 40% { transform: translate(428px, 22px); } 60%, 100% { transform: translate(428px, 220px); } }
-@keyframes lane3 { 0% { transform: translate(-60px, 22px); } 55% { transform: translate(728px, 22px); } 75%, 100% { transform: translate(728px, 220px); } }
-@media (prefers-reduced-motion: reduce) {
-  .box { animation: none; }
-  .b1 { transform: translate(128px, 22px); }
-  .b2 { transform: translate(428px, 90px); }
-  .b3 { transform: translate(728px, 130px); }
-}
-
-main { background: var(--sheet); }
-section { padding: 3.5rem 0 0; }
-section:last-child { padding-bottom: 4rem; }
-.projects { list-style: none; padding: 0; display: grid; gap: 2rem; }
-.projects li { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: .35rem 2rem; }
-section p + p { margin-top: 1rem; }
-dl { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: .75rem 2rem; }
-dt { font-weight: 600; }
-dd { margin: 0; }
-.badges { display: flex; flex-wrap: wrap; gap: .5rem; }
-footer.wrap { padding-block: 2rem 3rem; }
-@media (max-width: 40rem) {
-  .projects li, dl { grid-template-columns: minmax(0, 1fr); }
-  dl { gap: 0; }
-  dd { margin-bottom: 1rem; }
-  .lanes { font-size: 1rem; }
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..500&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
 </head>
 <body>
-<header class="wrap">
-  <div class="top">
-    <strong>Vinícius Santos</strong>
-    <nav aria-label="Profiles">
-      <a href="https://github.com/v-santos-eng">GitHub</a>
-      <a href="https://www.linkedin.com/in/vinicius-sag">LinkedIn</a>
-    </nav>
-  </div>
-  <h1>I take production planning off manual spreadsheets</h1>
-  <p class="lead">I’m a mechanical engineer in production planning and control in São Paulo. I build the scripts, integrations and data models that planning runs on, using Python, SQL, Power BI and SAP.</p>
+<a class="skip" href="#main" data-pt="Ir para o conteúdo">Skip to content</a>
 
-  <div class="line">
-    <svg viewBox="0 0 900 190" aria-hidden="true">
-      <g fill="#b9c7cb">
-        <path d="M110 60h80v130h-80zM410 60h80v130h-80zM710 60h80v130h-80z"/>
-      </g>
-      <path d="M0 16h900v58H0z" fill="var(--belt)"/>
-      <path d="M0 45h900" stroke="#4b6974" stroke-width="50" stroke-dasharray="3 17"/>
-      <g class="box b1"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
-      <g class="box b2"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
-      <g class="box b3"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
-    </svg>
-    <div class="lanes">
-      <span>Python script</span>
-      <span>Power BI model</span>
-      <span>Power Automate flow</span>
-    </div>
+<header class="wrap top">
+  <p class="name">Vinícius Santos</p>
+  <nav aria-label="Contact" data-pt-label="Contato">
+    <a href="mailto:vinicius020@gmail.com" data-pt="E-mail">Email</a>
+    <a href="https://www.linkedin.com/in/vinicius-sag">LinkedIn</a>
+    <a href="https://github.com/v-santos-eng">GitHub</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language" data-pt-label="Idioma" hidden>
+    <button type="button" data-lang="en" lang="en" aria-label="EN, English">EN</button>
+    <button type="button" data-lang="pt-BR" lang="pt-BR" aria-label="PT, português">PT</button>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <section>
-      <h2>Work</h2>
-      <p>I plan production at a global manufacturer of material-handling components, on SAP S/4HANA (PP, MM, SD, VC). Most of what I build starts as a spreadsheet someone maintains by hand and ends as something nobody has to think about again.</p>
-      <p>Before planning I spent four years in application engineering on conveyor and sortation projects: layout, throughput simulation in Emulate3D, bills of materials and quotation.</p>
-    </section>
-
-    <section>
-      <h2>Projects</h2>
-      <ul class="projects">
-        <li>
-          <h3><a href="https://github.com/v-santos-eng/boq-export-consolidator">boq-export-consolidator</a></h3>
-          <p>Flattens bill-of-quantities CSV exports into an incremental Excel workbook for Power BI.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/v-santos-eng/quant-fx-research">quant-fx-research</a></h3>
-          <p>Trading strategy research with broker-measured costs and a validation gate registered in advance. Mostly negative results, reported as such.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/v-santos-eng/forex-ml-trading">forex-ml-trading</a></h3>
-          <p>Machine-learning trading stack for MetaTrader 5: validation without leakage, risk management, execution and monitoring.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/v-santos-eng/autotrading-pipeline">autotrading-pipeline</a></h3>
-          <p>Dataset pipeline with causal features and embargoed walk-forward splits.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/v-santos-eng/forex-risk-analyzer">forex-risk-analyzer</a></h3>
-          <p>Position sizing and risk/return analysis that accounts for Brazilian tax.</p>
-        </li>
+<main id="main">
+  <section class="wrap hero">
+    <h1 data-pt="Faço operação complicada rodar como se fosse simples.">I make complicated operations run like simple ones.</h1>
+    <p class="lead" data-pt="Sou engenheiro mecânico. Planejo e controlo produção, modelo e simulo sistemas, e construo as ferramentas que faltam.">I’m a mechanical engineer. I plan and control production, model and simulate systems, and build the tools that are missing.</p>
+    <div class="aside">
+      <!-- Photo: add assets/portrait.jpg (4:5) and uncomment. The layout already makes room for it.
+      <img class="portrait" src="assets/portrait.jpg" width="480" height="600" alt="Portrait of Vinícius Santos"> -->
+      <ul class="anchors">
+        <li data-pt="Operações">Operations</li>
+        <li data-pt="Dados">Data</li>
+        <li data-pt="Automação">Automation</li>
       </ul>
-    </section>
+    </div>
+    <figure class="level">
+      <svg viewBox="0 0 1080 208" preserveAspectRatio="none" aria-hidden="true">
+        <g class="ghost"><rect x="92" y="80" width="86" height="22"/><rect x="92" y="54" width="86" height="22"/><rect x="272" y="80" width="86" height="22"/><rect x="272" y="54" width="86" height="22"/><rect x="272" y="28" width="86" height="22"/><rect x="542" y="80" width="86" height="22"/><rect x="722" y="80" width="86" height="22"/><rect x="722" y="54" width="86" height="22"/><rect x="722" y="28" width="86" height="22"/><rect x="722" y="2" width="86" height="22"/><rect x="902" y="80" width="86" height="22"/></g>
+        <g class="base"><rect x="2" y="184" width="86" height="22"/><rect x="2" y="158" width="86" height="22"/><rect x="92" y="184" width="86" height="22"/><rect x="92" y="158" width="86" height="22"/><rect x="92" y="132" width="86" height="22"/><rect x="92" y="106" width="86" height="22"/><rect x="182" y="184" width="86" height="22"/><rect x="182" y="158" width="86" height="22"/><rect x="182" y="132" width="86" height="22"/><rect x="272" y="184" width="86" height="22"/><rect x="272" y="158" width="86" height="22"/><rect x="272" y="132" width="86" height="22"/><rect x="272" y="106" width="86" height="22"/><rect x="362" y="184" width="86" height="22"/><rect x="362" y="158" width="86" height="22"/><rect x="362" y="132" width="86" height="22"/><rect x="362" y="106" width="86" height="22"/><rect x="452" y="184" width="86" height="22"/><rect x="542" y="184" width="86" height="22"/><rect x="542" y="158" width="86" height="22"/><rect x="542" y="132" width="86" height="22"/><rect x="542" y="106" width="86" height="22"/><rect x="632" y="184" width="86" height="22"/><rect x="632" y="158" width="86" height="22"/><rect x="722" y="184" width="86" height="22"/><rect x="722" y="158" width="86" height="22"/><rect x="722" y="132" width="86" height="22"/><rect x="722" y="106" width="86" height="22"/><rect x="812" y="184" width="86" height="22"/><rect x="812" y="158" width="86" height="22"/><rect x="812" y="132" width="86" height="22"/><rect x="902" y="184" width="86" height="22"/><rect x="902" y="158" width="86" height="22"/><rect x="902" y="132" width="86" height="22"/><rect x="902" y="106" width="86" height="22"/><rect x="992" y="184" width="86" height="22"/><rect x="992" y="158" width="86" height="22"/></g>
+        <g class="moved"><rect x="2" y="132" width="86" height="22" style="--x:90px;--y:-52px;--i:0"/><rect x="2" y="106" width="86" height="22" style="--x:90px;--y:-52px;--i:1"/><rect x="182" y="106" width="86" height="22" style="--x:90px;--y:-26px;--i:2"/><rect x="452" y="158" width="86" height="22" style="--x:-180px;--y:-104px;--i:3"/><rect x="452" y="132" width="86" height="22" style="--x:-180px;--y:-104px;--i:4"/><rect x="452" y="106" width="86" height="22" style="--x:90px;--y:-26px;--i:5"/><rect x="632" y="132" width="86" height="22" style="--x:90px;--y:-52px;--i:6"/><rect x="632" y="106" width="86" height="22" style="--x:90px;--y:-52px;--i:7"/><rect x="812" y="106" width="86" height="22" style="--x:-90px;--y:-78px;--i:8"/><rect x="992" y="132" width="86" height="22" style="--x:-270px;--y:-130px;--i:9"/><rect x="992" y="106" width="86" height="22" style="--x:-90px;--y:-26px;--i:10"/></g>
+      </svg>
+      <figcaption data-pt="O mesmo trabalho, nivelado.">The same work, levelled.</figcaption>
+    </figure>
+  </section>
 
-    <section>
-      <h2>Background</h2>
-      <dl>
-        <dt>Programming and data</dt><dd class="badges">
-          <img src="https://img.shields.io/badge/Python-2d4a56?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" height="28">
-          <img src="https://img.shields.io/badge/pandas-2d4a56?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" height="28">
-          <img src="https://img.shields.io/badge/scikit--learn-2d4a56?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" height="28">
-          <img src="https://img.shields.io/badge/FastAPI-2d4a56?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" height="28">
-          <img src="https://img.shields.io/badge/SQL-2d4a56?style=flat-square" alt="SQL" height="28">
-          <img src="https://img.shields.io/badge/Power%20BI-2d4a56?style=flat-square" alt="Power BI" height="28">
-          <img src="https://img.shields.io/badge/DAX-2d4a56?style=flat-square" alt="DAX" height="28">
-          <img src="https://img.shields.io/badge/Power%20Automate-2d4a56?style=flat-square" alt="Power Automate" height="28">
-        </dd>
-        <dt>Engineering</dt><dd class="badges">
-          <img src="https://img.shields.io/badge/SAP%20S%2F4HANA-2d4a56?style=flat-square&amp;logo=sap&amp;logoColor=white" alt="SAP S/4HANA" height="28">
-          <img src="https://img.shields.io/badge/Emulate3D-2d4a56?style=flat-square" alt="Emulate3D" height="28">
-          <img src="https://img.shields.io/badge/AutoCAD-2d4a56?style=flat-square&amp;logo=autocad&amp;logoColor=white" alt="AutoCAD" height="28">
-          <img src="https://img.shields.io/badge/Inventor-2d4a56?style=flat-square&amp;logo=autodesk&amp;logoColor=white" alt="Inventor" height="28">
-        </dd>
-        <dt>Education</dt><dd>BSc in Mechanical Engineering (2021), Lean Six Sigma, MBA in progress (2027)</dd>
-        <dt>Languages</dt><dd>Brazilian Portuguese (native), English (fluent)</dd>
-      </dl>
-    </section>
-  </div>
+  <section class="wrap split" aria-labelledby="do">
+    <h2 id="do" data-pt="O que eu faço">What I do</h2>
+    <ul class="fronts">
+      <li>
+        <h3 data-pt="Planejo a produção">Plan production</h3>
+        <p data-pt="Transformo demanda, capacidade e material em um plano que a fábrica consegue cumprir.">I turn demand, capacity and material into a plan the factory can keep.</p>
+        <p class="tools">SAP S/4HANA (PP, MM, SD, VC), Lean Six Sigma</p>
+      </li>
+      <li>
+        <h3 data-pt="Modelo e simulo sistemas">Model and simulate systems</h3>
+        <p data-pt="Testo a ideia em um modelo antes que alguém precise construí-la.">I test the idea in a model before anyone has to build it.</p>
+        <p class="tools">Emulate3D, AutoCAD, SolidWorks</p>
+      </li>
+      <li>
+        <h3 data-pt="Construo as ferramentas que faltam">Build the missing tools</h3>
+        <p data-pt="Quando o trabalho depende de copiar e conferir à mão, escrevo o dashboard, a automação ou o script que assume a tarefa.">When work depends on copying and checking by hand, I write the dashboard, automation or script that takes it over.</p>
+        <p class="tools">Python, Power BI, Power Automate</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="work">
+    <div class="work-head">
+      <h2 id="work" data-pt="Trabalhos selecionados">Selected work</h2>
+      <p data-pt="Nomes de empresas, clientes e dados internos ficam de fora.">Company names, customers and internal data are left out.</p>
+    </div>
+    <div class="cases">
+      <article>
+        <h3 data-pt="Muitas exportações, uma tabela">Many exports, one table</h3>
+        <p class="tools" data-pt="Automação em Python">Python automation</p>
+        <dl>
+          <dt data-pt="Problema">Problem</dt>
+          <dd data-pt="Um configurador gravava um CSV por pedido ou cotação. Responder a uma pergunta sobre o conjunto exigia abrir arquivo por arquivo.">A configurator wrote one CSV per order or quotation. Answering a question about all of them meant opening files one at a time.</dd>
+          <dt data-pt="O que fiz">What I did</dt>
+          <dd data-pt="Escrevi um script que reúne tudo em uma pasta de trabalho do Excel pronta para o Power BI e, a cada execução, processa só os arquivos novos.">I wrote a script that flattens everything into one Excel workbook ready for Power BI, and processes only the new files on each run.</dd>
+          <dt data-pt="Resultado">Result</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+        </dl>
+        <p><a href="https://github.com/v-santos-eng/boq-export-consolidator" data-pt="Ver a versão genérica no GitHub">See the generic version on GitHub</a></p>
+      </article>
+      <article>
+        <h3 data-pt="Fluxo de embalagem">Packaging flow</h3>
+        <p class="tools" data-pt="Projeto Lean Six Sigma">Lean Six Sigma project</p>
+        <dl>
+          <dt data-pt="Problema">Problem</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+          <dt data-pt="O que fiz">What I did</dt>
+          <dd data-pt="Conduzi um projeto Lean Six Sigma sobre o fluxo de embalagem. <mark>[PREENCHER]</mark>">I ran a Lean Six Sigma project on the packaging flow. <mark>[PREENCHER]</mark></dd>
+          <dt data-pt="Resultado">Result</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+        </dl>
+      </article>
+      <article>
+        <h3 data-pt="Indicadores de entrega">Delivery indicators</h3>
+        <p class="tools" data-pt="Dashboard em Power BI">Power BI dashboard</p>
+        <dl>
+          <dt data-pt="Problema">Problem</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+          <dt data-pt="O que fiz">What I did</dt>
+          <dd data-pt="Construí um dashboard com os indicadores de entrega. <mark>[PREENCHER]</mark>">I built a dashboard for the delivery indicators. <mark>[PREENCHER]</mark></dd>
+          <dt data-pt="Resultado">Result</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+        </dl>
+      </article>
+      <article>
+        <h3 data-pt="Simulação de sistemas">System simulation</h3>
+        <p class="tools" data-pt="Simulação em Emulate3D">Emulate3D simulation</p>
+        <dl>
+          <dt data-pt="Problema">Problem</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+          <dt data-pt="O que fiz">What I did</dt>
+          <dd data-pt="Modelei e simulei o sistema no Emulate3D. <mark>[PREENCHER]</mark>">I modelled and simulated the system in Emulate3D. <mark>[PREENCHER]</mark></dd>
+          <dt data-pt="Resultado">Result</dt>
+          <dd><mark>[PREENCHER]</mark></dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap split" aria-labelledby="path">
+    <h2 id="path" data-pt="Do chão de fábrica aos sistemas">From the shop floor to systems</h2>
+    <ol class="path">
+      <li>
+        <h3 data-pt="Operador de célula robotizada">Robotic cell operator</h3>
+        <p data-pt="Operação de uma célula robotizada FANUC na indústria automotiva.">Ran a FANUC robotic cell in the automotive industry.</p>
+      </li>
+      <li>
+        <h3 data-pt="Estágio em engenharia">Engineering internship</h3>
+        <p data-pt="A passagem do chão de fábrica para a engenharia.">The move from the shop floor into engineering.</p>
+      </li>
+      <li>
+        <h3 data-pt="Engenharia de aplicação">Application engineering</h3>
+        <p data-pt="Sistemas de armazenagem dinâmica, pallet flow e carton flow, com treinamento no centro de excelência da empresa na Alemanha.">Dynamic storage systems, pallet flow and carton flow, with training at the company’s centre of excellence in Germany.</p>
+      </li>
+      <li>
+        <h3 data-pt="Planejamento e controle de produção">Production planning and control</h3>
+        <p data-pt="Hoje, em uma multinacional de componentes industriais, em contato diário com times da Europa e da China.">Today, at a multinational maker of industrial components, working daily with teams in Europe and China.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap split" aria-labelledby="edu">
+    <h2 id="edu" data-pt="Formação e certificações">Education and certifications</h2>
+    <dl class="edu">
+      <dt data-pt="Engenharia Mecânica">Mechanical Engineering</dt>
+      <dd data-pt="Graduação, <mark>[PREENCHER]</mark>. Registro ativo no CREA-SP.">Bachelor’s degree, <mark>[PREENCHER]</mark>. Active CREA-SP registration, Brazil’s professional engineering council.</dd>
+      <dt>MBA, FGV</dt>
+      <dd data-pt="Em andamento, conclusão em 2027.">In progress, finishing in 2027.</dd>
+      <dt>Lean Six Sigma</dt>
+      <dd>Master Black Belt</dd>
+      <dt data-pt="Idiomas">Languages</dt>
+      <dd data-pt="Português nativo e inglês avançado, em uso diário.">Native Portuguese and advanced English, used every day.</dd>
+    </dl>
+  </section>
 </main>
 
 <footer class="wrap">
-  <p>These are personal projects. No employer or customer data appears in any of them.</p>
+  <p class="mail"><a href="mailto:vinicius020@gmail.com">vinicius020@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/vinicius-sag">linkedin.com/in/vinicius-sag</a></p>
+  <p><a href="https://github.com/v-santos-eng">github.com/v-santos-eng</a></p>
+  <p class="place">Brazil</p>
 </footer>
 </body>
 </html>
