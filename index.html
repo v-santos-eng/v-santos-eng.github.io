@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinícius Santos, mechanical engineer in production planning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
+<style>
+:root {
+  --steel: #dfe6e8;
+  --sheet: #f3f6f6;
+  --ink: #15303b;
+  --belt: #2d4a56;
+  --carton: #c98f4e;
+  --link: #0b5c73;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--steel); color: var(--ink); font: 400 1.125rem/1.55 Barlow, "Segoe UI", sans-serif; }
+.wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.5rem; }
+h1, h2, h3 { font-family: "Barlow Semi Condensed", Barlow, sans-serif; font-weight: 600; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(2.25rem, 6.5vw, 4.25rem); letter-spacing: -.015em; max-width: 17ch; }
+h2 { font-size: 1.9rem; margin-bottom: 1.5rem; }
+h3 { font-size: 1.35rem; }
+p { max-width: 64ch; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--carton); outline-offset: 3px; }
+
+.top { padding-top: 2rem; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin-bottom: clamp(2.5rem, 7vw, 5rem); }
+.top strong { font-weight: 600; }
+.top nav { display: flex; gap: 1.5rem; }
+.lead { margin-top: 1.5rem; font-size: 1.25rem; }
+
+.line { margin: 3rem 0 0; }
+.line svg { display: block; width: 100%; height: auto; overflow: hidden; }
+.lanes { display: grid; grid-template-columns: repeat(3, 1fr); padding: .5rem 0 3rem; text-align: center; font-weight: 500; line-height: 1.3; }
+.box { animation: 9s cubic-bezier(.45, 0, .55, 1) infinite both; }
+.b1 { animation-name: lane1; animation-delay: -1s; }
+.b2 { animation-name: lane2; animation-delay: -7s; }
+.b3 { animation-name: lane3; animation-delay: -4s; }
+@keyframes lane1 { 0% { transform: translate(-60px, 22px); } 25% { transform: translate(128px, 22px); } 45%, 100% { transform: translate(128px, 220px); } }
+@keyframes lane2 { 0% { transform: translate(-60px, 22px); } 40% { transform: translate(428px, 22px); } 60%, 100% { transform: translate(428px, 220px); } }
+@keyframes lane3 { 0% { transform: translate(-60px, 22px); } 55% { transform: translate(728px, 22px); } 75%, 100% { transform: translate(728px, 220px); } }
+@media (prefers-reduced-motion: reduce) {
+  .box { animation: none; }
+  .b1 { transform: translate(128px, 22px); }
+  .b2 { transform: translate(428px, 90px); }
+  .b3 { transform: translate(728px, 130px); }
+}
+
+main { background: var(--sheet); }
+section { padding: 3.5rem 0 0; }
+section:last-child { padding-bottom: 4rem; }
+.projects { list-style: none; padding: 0; display: grid; gap: 2rem; }
+.projects li { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: .35rem 2rem; }
+section p + p { margin-top: 1rem; }
+dl { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: .75rem 2rem; }
+dt { font-weight: 600; }
+dd { margin: 0; }
+footer { padding: 2rem 0 3rem; }
+@media (max-width: 40rem) {
+  .projects li, dl { grid-template-columns: minmax(0, 1fr); }
+  dl { gap: 0; }
+  dd { margin-bottom: 1rem; }
+  .lanes { font-size: 1rem; }
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <strong>Vinícius Santos</strong>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/v-santos-eng">GitHub</a>
+      <a href="https://www.linkedin.com/in/vinicius-sag">LinkedIn</a>
+    </nav>
+  </div>
+  <h1>I take production planning off manual spreadsheets</h1>
+  <p class="lead">I’m a mechanical engineer in production planning and control in São Paulo. I build the scripts, integrations and data models that planning runs on, using Python, SQL, Power BI and SAP.</p>
+
+  <div class="line">
+    <svg viewBox="0 0 900 190" aria-hidden="true">
+      <g fill="#b9c7cb">
+        <path d="M110 60h80v130h-80zM410 60h80v130h-80zM710 60h80v130h-80z"/>
+      </g>
+      <path d="M0 16h900v58H0z" fill="var(--belt)"/>
+      <path d="M0 45h900" stroke="#4b6974" stroke-width="50" stroke-dasharray="3 17"/>
+      <g class="box b1"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
+      <g class="box b2"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
+      <g class="box b3"><path d="M0 0h44v44H0z" fill="var(--carton)"/><path d="M18 0h8v44h-8z" fill="#e8c593"/></g>
+    </svg>
+    <div class="lanes">
+      <span>Python script</span>
+      <span>Power BI model</span>
+      <span>Power Automate flow</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section>
+      <h2>Work</h2>
+      <p>I plan production at a global manufacturer of material-handling components, on SAP S/4HANA (PP, MM, SD, VC). Most of what I build starts as a spreadsheet someone maintains by hand and ends as something nobody has to think about again.</p>
+      <p>Before planning I spent four years in application engineering on conveyor and sortation projects: layout, throughput simulation in Emulate3D, bills of materials and quotation.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/v-santos-eng/boq-export-consolidator">boq-export-consolidator</a></h3>
+          <p>Flattens bill-of-quantities CSV exports into an incremental Excel workbook for Power BI.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/v-santos-eng/quant-fx-research">quant-fx-research</a></h3>
+          <p>Trading strategy research with broker-measured costs and a validation gate registered in advance. Mostly negative results, reported as such.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/v-santos-eng/forex-ml-trading">forex-ml-trading</a></h3>
+          <p>Machine-learning trading stack for MetaTrader 5: validation without leakage, risk management, execution and monitoring.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/v-santos-eng/autotrading-pipeline">autotrading-pipeline</a></h3>
+          <p>Dataset pipeline with causal features and embargoed walk-forward splits.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/v-santos-eng/forex-risk-analyzer">forex-risk-analyzer</a></h3>
+          <p>Position sizing and risk/return analysis that accounts for Brazilian tax.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Background</h2>
+      <dl>
+        <dt>Programming and data</dt><dd>Python (pandas, scikit-learn, FastAPI), SQL, Power BI and DAX, Power Automate</dd>
+        <dt>Engineering</dt><dd>SAP S/4HANA, Emulate3D, AutoCAD, Inventor</dd>
+        <dt>Education</dt><dd>BSc in Mechanical Engineering (2021), Lean Six Sigma, MBA in progress (2027)</dd>
+        <dt>Languages</dt><dd>Brazilian Portuguese (native), English (fluent)</dd>
+      </dl>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p>These are personal projects. No employer or customer data appears in any of them.</p>
+</footer>
+</body>
+</html>
