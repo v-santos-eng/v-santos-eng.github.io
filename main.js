@@ -56,7 +56,7 @@ function flow(canvas) {
       tone: i % 6 === 2 ? 1 : i % 8 === 5 ? 2 : 0,
     }));
     pulses = Array.from({ length: small ? 9 : 24 }, (_, i) => ({
-      l: lines[(i * 7) % n], u: Math.random(), v: .07 + Math.random() * .1, rgb: i % 3 === 2 ? '110,231,249' : '255,140,84',
+      l: lines[(i * 7) % n], u: Math.random(), v: .07 + Math.random() * .1, rgb: i % 3 === 2 ? '170,202,255' : '221,245,119',
     }));
     draw();
   }
@@ -81,7 +81,7 @@ function flow(canvas) {
   function draw() {
     ctx.clearRect(0, 0, W, H);
     const reach = 1.02 * (1 - (1 - Math.min(1, age / 1.5)) ** 3);
-    ['190,208,235', '255,107,44', '34,211,238'].forEach((rgb, tone) => {
+    ['190,208,235', '210,242,74', '141,185,255'].forEach((rgb, tone) => {
       const g = ctx.createLinearGradient(0, 0, W, 0);
       g.addColorStop(0, `rgba(${rgb},${tone ? .16 : .07})`);
       g.addColorStop(.6, `rgba(${rgb},${tone ? .75 : .34})`);
