@@ -1,0 +1,64 @@
+<main id="main">
+  <section class="cover">
+    <div class="wrap">
+      <p class="back"><a href="{{home}}#work" data-en="Selected work">Trabalhos selecionados</a></p>
+      <h1 data-en="Many exports, one table">Muitas exportações, uma tabela</h1>
+      <p class="tools" data-en="Python automation">Automação em Python</p>
+      <figure class="show">
+        <div class="pair">
+          <div><p class="tools" data-en="One of the 20 sample CSV files, shortened">Um dos 20 arquivos CSV do exemplo, resumido</p>
+          <pre tabindex="0" aria-label="Trecho do CSV" data-en-label="Part of the CSV">5000100;BoQ export
+;;MOD-R100;2;;;;;13.11.2025
+;;;;LEN_MM;3000
+;;;;WIDTH_MM;420
+;;;;DRIVE_VOLTAGE;24
+;;MOD-R200;2;;;;;14.02.2025
+;;;;LEN_MM;3000
+;;;;WIDTH_MM;620
+;;;;DRIVE_VOLTAGE;24</pre></div>
+          <div><p class="tools" data-en="The same information in the table">As mesmas informações na tabela</p>
+          <div class="scroller" tabindex="0" role="region" aria-label="Trecho da tabela" data-en-label="Part of the table"><table><thead><tr><th scope="col">Document</th><th scope="col">Module</th><th scope="col">Quantity</th><th scope="col">Length (mm)</th><th scope="col">Width (mm)</th><th scope="col">Voltage (V)</th></tr></thead><tbody><tr><td>5000100</td><td>MOD-R100</td><td>2</td><td>3000</td><td>420</td><td>24</td></tr><tr><td>5000100</td><td>MOD-R200</td><td>2</td><td>3000</td><td>620</td><td>24</td></tr></tbody></table></div></div>
+        </div>
+        <figcaption data-en="Invented sample data from the public version. Its 20 files become 83 rows; running it again adds none.">Dados de exemplo inventados, da versão pública. Os 20 arquivos viram 83 linhas; rodar de novo não acrescenta nenhuma.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="light">
+    <div class="wrap story">
+      <div class="part">
+        <h2 data-en="Problem">Problema</h2>
+        <div>
+          <p data-en="A configurator wrote one CSV per order or quotation. Answering a question about all of them meant opening files one at a time.">Um configurador gravava um CSV por pedido ou cotação. Responder a uma pergunta sobre o conjunto exigia abrir arquivo por arquivo.</p>
+          <p data-en="Each file lists the modules and, underneath each one, its characteristics. That layout suits an ERP import, but not analysis.">Cada arquivo lista os módulos e, embaixo de cada um, as suas características. Esse formato serve para importar no ERP, mas não para analisar.</p>
+        </div>
+      </div>
+      <div class="part">
+        <h2 data-en="What I did">O que fiz</h2>
+        <div>
+          <p data-en="I wrote a script that flattens everything into one Excel workbook ready for Power BI, and processes only the new files on each run.">Escrevi um script que reúne tudo em uma pasta de trabalho do Excel pronta para o Power BI e, a cada execução, processa só os arquivos novos.</p>
+          <ul>
+            <li data-en="Reads every CSV in one or more folders.">Lê todos os CSVs de uma ou mais pastas.</li>
+            <li data-en="Tells orders from quotations by the prefix of the document number.">Separa pedidos de cotações pelo prefixo do número do documento.</li>
+            <li data-en="Turns each module, with its characteristics, into one row.">Transforma cada módulo, com as suas características, em uma linha.</li>
+            <li data-en="Adds only the documents that are not in the workbook yet.">Acrescenta só os documentos que ainda não estão na pasta de trabalho.</li>
+            <li data-en="Reports a file it cannot read and carries on with the others.">Avisa quando um arquivo não pode ser lido e segue com os outros.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="part">
+        <h2 data-en="Result">Resultado</h2>
+        <div>
+          <p data-en="What used to mean opening files one by one is now a refresh in Power BI.">O que antes exigia abrir arquivo por arquivo virou uma atualização no Power BI.</p>
+          <p><a href="https://github.com/v-santos-eng/boq-export-consolidator" data-en="See the generic version on GitHub">Ver a versão genérica no GitHub</a></p>
+        </div>
+      </div>
+      <div class="part">
+        <h2 data-en="About the data">Sobre os dados</h2>
+        <div>
+          <p data-en="The public code is a generic rewrite of a tool I built at work. Product codes, documents and customer names are invented.">O código público é uma reescrita genérica da ferramenta que fiz no trabalho. Códigos, documentos e nomes de clientes foram inventados.</p>
+        </div>
+      </div>
+      <p class="next"><span class="tools" data-en="Next project">Próximo projeto</span> <a href="{{home}}projetos/embalagem/" data-en-href="{{home}}projects/packaging/" data-en="Packaging flow">Fluxo de embalagem</a></p>
+    </div>
+  </section>
+</main>
