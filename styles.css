@@ -50,7 +50,7 @@ h2 { font-size: var(--t-h2); line-height: .98; letter-spacing: -.025em; }
 h3, .badge dt { font-size: var(--t-h3); line-height: 1.08; letter-spacing: -.015em; }
 p, dd { max-width: 58ch; text-wrap: pretty; }
 .tools, .case dt, .caption, .anchors, .lang { font-family: var(--mono); font-size: var(--t-label); }
-.result, .marquee { font-family: var(--mono); font-size: var(--t-mono); }
+.marquee { font-family: var(--mono); font-size: var(--t-mono); }
 .tools { color: var(--soft); }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .3em; transition: color .3s var(--expo); }
 :focus-visible { outline: 2px solid var(--cool); outline-offset: 4px; border-radius: 4px; }
@@ -169,8 +169,6 @@ h1 { font-size: inherit; }
 .case dt { color: var(--soft); margin-bottom: .2rem; }
 .case dd + dt { margin-top: 1.25rem; }
 .case dt:nth-of-type(3) { margin-top: auto; padding-top: 1.75rem; }
-.result { line-height: 1.4; letter-spacing: -.02em; }
-.result b { display: block; margin: .06em 0 .1em -.03em; font-weight: 600; font-size: clamp(3.25rem, 2rem + 4.6vw, 6rem); line-height: 1; letter-spacing: -.07em; color: var(--lime); white-space: nowrap; }
 .case > p:last-child:not(.tools) { margin-top: 1.5rem; }
 .case a { display: inline-block; padding-block: .25rem; }
 .case a:hover { color: var(--cool); }

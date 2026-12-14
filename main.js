@@ -206,15 +206,6 @@ function homeMotion() {
     li.classList.add('off');
     ScrollTrigger.create({ trigger: li, start: 'top 60%', onEnter: () => li.classList.remove('off'), onLeaveBack: () => li.classList.add('off') });
   }
-
-  // Only real figures count up; today there is one.
-  ScrollTrigger.create({
-    trigger: '.case.b dt:last-of-type', start: 'top 85%', once: true,
-    onEnter: () => {
-      const n = $('[data-count]'), end = Number(n.textContent), s = { v: 0 };
-      gsap.to(s, { v: end, duration: 1.1, ease: 'power3.out', onUpdate: () => { n.textContent = Math.round(s.v); } });
-    },
-  });
 }
 
 function pointerMotion() {
