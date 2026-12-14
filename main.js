@@ -207,7 +207,7 @@ function homeMotion() {
     ScrollTrigger.create({ trigger: li, start: 'top 60%', onEnter: () => li.classList.remove('off'), onLeaveBack: () => li.classList.add('off') });
   }
 
-  // Only real figures count up; today there is one.
+  // The one large figure counts up when it appears.
   ScrollTrigger.create({
     trigger: '.case.b dt:last-of-type', start: 'top 85%', once: true,
     onEnter: () => {

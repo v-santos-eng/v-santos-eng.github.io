@@ -24,8 +24,8 @@ export const pages = [
   },
   {
     src: 'packaging.html',
-    pt: { path: 'projetos/embalagem/', title: 'Fluxo de embalagem | Vinícius Santos', description: 'Um processo de unidades de manuseio no SAP que eliminou lançamentos manuais entre a embalagem e o fechamento da ordem.' },
-    en: { path: 'en/projects/packaging/', title: 'Packaging flow | Vinícius Santos', description: 'A handling unit process in SAP that removed manual postings between packing and closing the order.' },
+    pt: { path: 'projetos/embalagem/', title: 'Fluxo de embalagem | Vinícius Santos', description: 'Projeto de certificação Lean Six Sigma: fluxo de embalagem e faturamento com handling units no SAP, pronto para implantação.' },
+    en: { path: 'en/projects/packaging/', title: 'Packaging flow | Vinícius Santos', description: 'Lean Six Sigma certification project: a packing and invoicing flow with handling units in SAP, ready to roll out.' },
   },
   {
     src: 'delivery.html',
