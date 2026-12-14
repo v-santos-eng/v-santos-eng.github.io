@@ -218,6 +218,7 @@ test('works without script and without the CDN', async ({ browser }) => {
 });
 
 test('on a phone, flow lines never hurt the contrast of the header', async ({ page }) => {
+  test.slow(); // reads dozens of screenshots pixel by pixel
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto('/');
   await page.waitForTimeout(1500);
