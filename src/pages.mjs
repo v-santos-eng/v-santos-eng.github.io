@@ -24,8 +24,8 @@ export const pages = [
   },
   {
     src: 'packaging.html',
-    pt: { path: 'projetos/embalagem/', title: 'Fluxo de embalagem | Vinícius Santos', description: 'Um processo de unidades de manuseio no SAP que eliminou lançamentos manuais entre a embalagem e o fechamento da ordem.' },
-    en: { path: 'en/projects/packaging/', title: 'Packaging flow | Vinícius Santos', description: 'A handling unit process in SAP that removed manual postings between packing and closing the order.' },
+    pt: { path: 'projetos/embalagem/', title: 'Fluxo de embalagem | Vinícius Santos', description: 'Um processo de unidades de manuseio no SAP, pronto para implementação, para eliminar lançamentos manuais entre a embalagem e o fechamento da ordem.' },
+    en: { path: 'en/projects/packaging/', title: 'Packaging flow | Vinícius Santos', description: 'A handling unit process in SAP, ready to implement, to remove manual postings between packing and closing the order.' },
   },
   {
     src: 'delivery.html',
