@@ -169,6 +169,7 @@ h1 { font-size: inherit; }
 .case dt { color: var(--soft); margin-bottom: .2rem; }
 .case dd + dt { margin-top: 1.25rem; }
 .case dt:nth-of-type(3) { margin-top: auto; padding-top: 1.75rem; }
+.case dd b { display: block; margin: .06em 0 .1em -.03em; font-weight: 700; font-size: clamp(3.25rem, 2rem + 4.6vw, 6rem); line-height: 1; letter-spacing: -.04em; color: var(--lime); white-space: nowrap; }
 .case > p:last-child:not(.tools) { margin-top: 1.5rem; }
 .case a { display: inline-block; padding-block: .25rem; }
 .case a:hover { color: var(--cool); }
