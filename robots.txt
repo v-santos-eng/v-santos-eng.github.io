@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://v-santos-eng.github.io/vagas-jaguariuna/sitemap.xml
